@@ -1,0 +1,82 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey"],
+      "responses": [
+        "Hello! Welcome to Amity University Raipur.",
+        "Hi there! How can I help you today?"
+      ]
+    },
+    {
+      "tag": "courses",
+      "patterns": ["courses", "available courses", "programs offered"],
+      "responses": [
+        "Available courses are: B.Tech CSE, B.Tech Civil, B.Tech Mechanical, B.Tech Electronics, B.Tech Biotechnology, BBA, BCA, MBA, B.Com and Psychology."
+      ]
+    },
+    {
+      "tag": "fees",
+      "patterns": ["fees", "fee structure", "course fees", "college fees"],
+      "responses": [
+        "Course-wise fee structure per semester:\nB.Tech CSE - Rs. 70,000\nB.Tech Civil - Rs. 60,000\nB.Tech Mechanical - Rs. 55,000\nB.Tech Electronics - Rs. 65,000\nB.Tech Biotechnology - Rs. 80,000\nBBA - Rs. 50,000\nBCA - Rs. 55,000\nMBA - Rs. 1,30,000\nB.Com - Rs. 67,000\nPsychology - Rs. 45,000"
+      ]
+    },
+    {
+      "tag": "hostel",
+      "patterns": ["hostel", "hostel fees", "hostel facility"],
+      "responses": [
+        "Hostel facilities are available. Hostel fees range from Rs. 80,000 to Rs. 1,60,000 per annum depending on room type and facilities."
+      ]
+    },
+    {
+      "tag": "admission",
+      "patterns": ["admission", "how to apply", "admission process"],
+      "responses": [
+        "You can apply online through the official university admission portal."
+      ]
+    },
+    {
+      "tag": "placement",
+      "patterns": ["placement", "job opportunities"],
+      "responses": [
+        "The university offers good placement opportunities with reputed companies."
+      ]
+    },
+    {
+      "tag": "scholarship",
+      "patterns": ["scholarship", "financial aid"],
+      "responses": [
+        "Yes, scholarships are available for meritorious students."
+      ]
+    },
+    {
+      "tag": "library",
+      "patterns": ["library", "books"],
+      "responses": [
+        "The university has a well-equipped library with books and digital resources."
+      ]
+    },
+    {
+      "tag": "faculty",
+      "patterns": ["faculty", "teachers"],
+      "responses": [
+        "The university has experienced and qualified faculty members."
+      ]
+    },
+    {
+      "tag": "location",
+      "patterns": ["location", "college address"],
+      "responses": [
+        "Amity University Raipur is located in Raipur, Chhattisgarh."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "thanks"],
+      "responses": [
+        "Thank you for visiting. Have a great day!"
+      ]
+    }
+  ]
+}
